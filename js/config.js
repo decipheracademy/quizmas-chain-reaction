@@ -5,6 +5,7 @@ window.CR_CONFIG = {
   SHEETS_URL: "https://script.google.com/macros/s/AKfycbzxAbynK-IJnqTZnjvMTBGATtzqUDDBsUL1kxRjUNJGn_zTyS02vBRsnm8DaHUpS7DC/exec",
   GAME_ID: "chain-reaction",
   GAME_NAME: "Chain Reaction Carnival",
+  BOARD: "fun", // the shared Fun Games scoreboard
   // Fun games are saved apart from the skill-based games (their own "Fun Scores" tab).
   CATEGORY: "Entertainment",
   // Building time, in seconds, for each ride.

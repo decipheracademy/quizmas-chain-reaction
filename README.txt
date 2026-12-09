@@ -37,7 +37,7 @@ GAME RULES
     Fewer pieces bonus (par or fewer)                  10
     Speedy bonus (solved with a third of the time left) 10
   Final score = average of the three rides (out of 100). Every play is saved; the dashboard shows each
-  student's best score. Fun-game scores are kept apart from the skill-based scores.
+  student's latest score. Fun-game scores are kept apart from the skill-based scores.
 
 TESTING SWITCHES (for staff only)
   index.html?skip=1       jump straight into the rides as "Test Player" (TEST-1)
@@ -48,3 +48,14 @@ CREDITS
   Matter.js physics (MIT), GSAP (GreenSock standard no-charge licence), SheetJS (Apache 2.0).
   Fonts (SIL Open Font Licence): Bungee, Baloo 2, Nunito.
   All pieces, illustrations, sounds and music are original to this game.
+
+SCOREBOARD AND CLASS (version 3)
+- Students type their name and pick their class. There is no Quizmas ID.
+- A student is "name + class", and the scoreboard shows each student's latest score.
+- The results screen has a 🏆 Scoreboard button. It shows every position, with medals and badges.
+- Projector view: open <your game link>/scoreboard/ on the big screen.
+  It goes full screen, shows the top 3 on a podium and refreshes every 30 seconds.
+- Staff dashboard (<your game link>/dashboard/, password from Code.gs) has switches:
+  - hide or show each scoreboard;
+  - reveal each Total (starts on "Results coming soon…").
+- Needs Code.gs version 3 in the score sheet. See the setup guide.
